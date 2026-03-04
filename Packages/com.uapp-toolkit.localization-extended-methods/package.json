@@ -1,0 +1,21 @@
+{
+  "name": "com.uapp-toolkit.localization-extended-methods",
+  "version": "1.0.0",
+  "displayName": "Localization Extended Methods",
+  "description": "A collection of extension methods for localization, including string formatting and other utilities to enhance the localization process in Unity projects.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "dependencies": {
+    "com.unity.localization": "1.5.7"
+  },
+  "keywords": [
+    "localization",
+    "tool",
+    "stringFormat"
+  ],
+  "author": {
+    "name": "Surov Volodymyr",
+    "email": "vovkasu@gmail.com"
+  },
+  "samples": []  
+}  
